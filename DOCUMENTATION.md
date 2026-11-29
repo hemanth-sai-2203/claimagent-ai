@@ -1,6 +1,6 @@
 # ClaimPilot AI — Final Submission & Technical Documentation
 
-**Candidate Name:** [Your Name Here]
+**Candidate Name:** Revelli Sai Ganesh
 **Date:** June 5, 2026
 
 ---
@@ -8,7 +8,7 @@
 ## Deliverable Links
 
 ### 1. GitHub Repository
-https://github.com/hemanth-sai-2203/claimagent-ai
+https://github.com/revellisaiganesh2805/Claimpilot-Ai
 
 
 ### 2. Deployed Application
@@ -21,7 +21,7 @@ https://drive.google.com/drive/folders/1S9HYYGdCu4tB1i4ARjAX4POdfjcg27lU?usp=sha
 
 
 ### 4. Demo Video (drive link)
-
+https://drive.google.com/drive/folders/1Ym6RPt53WBTcjxmfcHvLbZ3o5TFeL_Bd?usp=sharing
 
 ---
 

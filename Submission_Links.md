@@ -1,12 +1,12 @@
 # ClaimPilot AI - Final Submission Links
 
-**Candidate Name:** [Your Name Here]
+**Candidate Name:** Revelli Sai Ganesh
 **Date:** June 5, 2026
 
 ---
 
 ### 1. GitHub Repository Link
-https://github.com/hemanth-sai-2203/claimagent-ai
+https://github.com/revellisaiganesh2805/Claimpilot-Ai
 *(Ensure the repository is set to Public)*
 
 ### 2. Deployed Website / Application Link
